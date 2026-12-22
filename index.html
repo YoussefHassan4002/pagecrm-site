@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>PageCRM — Precision B2B Lead Capture &amp; Deduplicated CRM Sidekick</title>
+  <meta name="description" content="Sharp, zero-bloat Chrome Side Panel for B2B sales teams. Free local preview first, structured AI brief on click, and domain-deduplicated sync to Notion, HubSpot, Airtable, and Google Sheets.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="scroll-rail" aria-hidden="true">
+    <div id="scroll-bar" class="scroll-rail-bar"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="frame nav">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        PageCRM
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workflow">01 / Workflow</a>
+        <a href="#compare">02 / Compare</a>
+        <a href="#pricing">03 / Pricing</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="toggle-motion" class="btn btn-sm" type="button">Pause 3D Motion</button>
+        <a class="btn btn-primary btn-sm" href="#free-key">Get Free Key</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="frame hero-grid">
+        <div>
+          <div class="kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            Manifest V3 Side Panel · 35 KB · Zero Background Scraping
+          </div>
+          <h1>Prospect any site. Keep your CRM <em>zero-duplicate</em>.</h1>
+          <p class="hero-lead">
+            A sharp, keyboard-fast Chrome Side Panel built for founders and B2B revenue teams. Inspect any company website locally for free, run an AI brief only when you choose, and push clean deduplicated records straight to Notion, HubSpot, Airtable, or Google Sheets.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#free-key">Generate Free Starter Key</a>
+            <a class="btn btn-secondary" href="#workflow">Explore 3D Workflow ↓</a>
+          </div>
+        </div>
+
+        <aside class="spec-box" aria-label="Product benchmarks">
+          <div class="spec-head">
+            <span>SYS // SPECIFICATION</span>
+            <span>REV 1.0</span>
+          </div>
+          <div class="spec-rows">
+            <div class="spec-cell">
+              <span class="spec-label">Local Preview Cost</span>
+              <span class="spec-val ok">$0 / ∞</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Extension Footprint</span>
+              <span class="spec-val">~35 KB</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duplicate CRM Entries</span>
+              <span class="spec-val ok">0%</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Solo Pro Plan</span>
+              <span class="spec-val">$19/mo</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3D SCROLLYTELLING WORKFLOW -->
+    <section id="workflow" class="stage-section">
+      <div class="frame">
+        <div class="section-bar">
+          <div>
+            <span class="section-index">01 / Interactive Architecture</span>
+            <h2>Scroll through every step of a 4-second capture.</h2>
+          </div>
+          <span class="tag">Scroll or click chapters 01–04</span>
+        </div>
+
+        <div class="scrolly-layout">
+          <div class="chapters" id="chapters">
+            <article class="chapter is-active" data-step="0" tabindex="0">
+              <span class="chapter-num">STEP 01 / ZERO-CREDIT LOCAL SCAN</span>
+              <h3>Preview every prospect locally before spending a single credit.</h3>
+              <p>
+                Unlike Apollo or Lusha—which silently burn monthly reveal credits the second a profile loads—PageCRM reads the active tab's domain, public emails, meta copy, and social links right inside Chrome for free.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag ok">0 Credits Used</span>
+                <span class="tag">User-Initiated Only</span>
+                <span class="tag">Works on Gmail + Any Site</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="1" tabindex="0">
+              <span class="chapter-num">STEP 02 / STRUCTURED AI BRIEF</span>
+              <h3>One click distills the page into an ICP score &amp; opening hook.</h3>
+              <p>
+                When a company fits your pipeline, hit Enrich. Our ASP.NET Core 10 API calls Gemini with strict JSON schema enforcement to extract offer, audience, bottlenecks, an ICP fit score (1–10), and a grounded personalization line.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag">Strict JSON Schema</span>
+                <span class="tag">Custom ICP Rubric</span>
+                <span class="tag">~1.4s Response</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="2" tabindex="0">
+              <span class="chapter-num">STEP 03 / DOMAIN DEDUPLICATION GATE</span>
+              <h3>Automatic domain lookup stops messy CRM duplicates cold.</h3>
+              <p>
+                Before writing anything, PageCRM matches the normalized company domain against both your saved vault and your connected CRM. Existing accounts receive clean `PATCH` updates instead of duplicate rows.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag ok">Domain-Keyed Upsert</span>
+                <span class="tag">Encrypted Tokens at Rest</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="3" tabindex="0">
+              <span class="chapter-num">STEP 04 / 1-CLICK CRM PUSH &amp; REPLY DRAFT</span>
+              <h3>Sync to your stack and copy a tailored email + 3-day follow-up.</h3>
+              <p>
+                Route the enriched record straight to Notion, HubSpot, Airtable, or Google Sheets—or switch to the Draft tab to generate a concise cold email or contextual Gmail reply ready to paste.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag">Notion · HubSpot · Airtable · Sheets</span>
+                <span class="tag">1-Click CSV Export</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- STICKY 3D RIG -->
+          <div class="stage-col">
+            <div class="stage-viewport">
+              <div class="stage-hud">
+                <span id="hud-label">STAGE 01 // LOCAL DOM SCAN</span>
+                <div class="hud-dots" role="group" aria-label="Select 3D stage">
+                  <button class="hud-step-btn is-active" data-goto="0" type="button">01</button>
+                  <button class="hud-step-btn" data-goto="1" type="button">02</button>
+                  <button class="hud-step-btn" data-goto="2" type="button">03</button>
+                  <button class="hud-step-btn" data-goto="3" type="button">04</button>
+                </div>
+              </div>
+
+              <div class="scene-3d" id="scene-3d">
+                <div class="rig-3d" id="rig-3d" data-step="0">
+                  <!-- BASE LAYER: BROWSER + SIDE PANEL -->
+                  <div class="layer-browser">
+                    <div class="browser-chrome">
+                      <div class="chrome-squares" aria-hidden="true"><span></span><span></span><span></span></div>
+                      <span>https://northstarops.io/pricing</span>
+                      <span>MV3</span>
+                    </div>
+                    <div class="browser-body">
+                      <div class="prospect-site">
+                        <div class="scan-beam" aria-hidden="true"></div>
+                        <span class="mock-tag">PROSPECT WEBPAGE</span>
+                        <div class="mock-h">Northstar Ops — B2B Fulfillment Analytics</div>
+                        <div class="mock-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <div class="mock-email">FOUND: sales@northstarops.io</div>
+                      </div>
+                      <div class="mock-panel">
+                        <div class="mock-panel-head">
+                          <span>PAGECRM</span>
+                          <span style="color:var(--ok);">LIVE</span>
+                        </div>
+                        <div class="mock-kv">
+                          <span>DOMAIN</span>
+                          <strong>northstarops.io</strong>
+                        </div>
+                        <div class="mock-kv">
+                          <span>PREVIEW</span>
+                          <strong>0 CREDITS</strong>
+                        </div>
+                        <div class="mock-kv">
+                          <span>STATUS</span>
+                          <strong id="panel-live-status">READY TO ENRICH</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- FLOATING 3D LAYER 1: AI BRIEF -->
+                  <div class="layer-card" aria-hidden="true">
+                    <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                      <strong style="color:var(--accent);">AI BRIEF</strong>
+                      <strong style="color:var(--ok);">ICP 9/10</strong>
+                    </div>
+                    <div style="margin-bottom:6px;">B2B fulfillment SaaS ($199+/mo). Strong fit for outbound ops automation.</div>
+                    <div style="border-top:1px solid var(--line);padding-top:5px;color:var(--muted);">HOOK: "Saw Northstar's pricing tiers..."</div>
+                  </div>
+
+                  <!-- FLOATING 3D LAYER 2: DEDUPLICATION GATE -->
+                  <div class="layer-dedup" aria-hidden="true">
+                    <div style="color:#2bd98c;font-weight:700;margin-bottom:4px;">✓ DOMAIN DEDUP GATE</div>
+                    <div>MATCH: domain == "northstarops.io"</div>
+                    <div style="color:#a7b1c2;margin-top:3px;">ACTION → PATCH EXISTING RECORD (0 DUPES)</div>
+                  </div>
+
+                  <!-- FLOATING 3D LAYER 3: CRM SYNC & DRAFT -->
+                  <div class="layer-sync" aria-hidden="true">
+                    <div style="display:flex;justify-content:space-between;">
+                      <strong>CRM DISPATCH + DRAFT</strong>
+                      <span style="color:var(--ok);">200 OK</span>
+                    </div>
+                    <div class="sync-grid">
+                      <div class="sync-node"><span>Notion</span><b>✓</b></div>
+                      <div class="sync-node"><span>HubSpot</span><b>✓</b></div>
+                      <div class="sync-node"><span>Airtable</span><b>✓</b></div>
+                      <div class="sync-node"><span>Sheets</span><b>✓</b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-foot">
+                <span id="hud-angle">ROT X: 14° · Y: -18° · Z: 0°</span>
+                <span>MOVE CURSOR TO INSPECT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUYER COMPARISON TABLE -->
+    <section id="compare" class="section">
+      <div class="frame">
+        <div class="section-bar">
+          <div>
+            <span class="section-index">02 / Why Teams Switch</span>
+            <h2>Built to replace $89/seat bloatware.</h2>
+          </div>
+        </div>
+
+        <div class="table-wrap reveal-card">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th class="col-us">PageCRM ($19/mo)</th>
+                <th>Surfe ($39–$89/mo)</th>
+                <th>Apollo / Lusha ($37–$119/mo)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Free local page preview before spending credits</td>
+                <td class="col-us">Yes — unlimited ($0)</td>
+                <td>No</td>
+                <td>Accidental reveal burns common</td>
+              </tr>
+              <tr>
+                <td>Works across any B2B website + Gmail (TOS-safe)</td>
+                <td class="col-us">Yes — zero bot scraping</td>
+                <td>Primarily LinkedIn-bound</td>
+                <td>LinkedIn velocity block risk</td>
+              </tr>
+              <tr>
+                <td>Domain-keyed deduplication before CRM write</td>
+                <td class="col-us">Built-in (Notion, HubSpot, Airtable)</td>
+                <td>Sync conflicts reported</td>
+                <td>Manual CSV dedup needed</td>
+              </tr>
+              <tr>
+                <td>Extension footprint &amp; browser speed</td>
+                <td class="col-us">~35 KB zero-dep MV3</td>
+                <td>Heavy DOM overlay</td>
+                <td>Heavy multi-script RAM usage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section">
+      <div class="frame">
+        <div class="section-bar">
+          <div>
+            <span class="section-index">03 / Transparent Pricing</span>
+            <h2>Pay for verified output, never seat bloat.</h2>
+          </div>
+          <div class="billing-switch" role="group" aria-label="Billing interval">
+            <button class="billing-btn is-active" data-billing="monthly" type="button">Monthly</button>
+            <button class="billing-btn" data-billing="annual" type="button">Annual (-21%)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid reveal-card">
+          <article class="plan">
+            <span class="plan-tag">01 // EVALUATE</span>
+            <h3>Free Starter</h3>
+            <div class="plan-price">$0 <small>/ mo</small></div>
+            <ul class="plan-list">
+              <li>Unlimited free local page previews</li>
+              <li>15 AI company briefs &amp; drafts / month</li>
+              <li>Deduplicated lead vault + CSV export</li>
+              <li>Dry-run CRM sync testing</li>
+            </ul>
+            <a class="btn btn-secondary" href="#free-key">Get Free Key</a>
+          </article>
+
+          <article class="plan featured">
+            <span class="plan-tag">02 // MOST POPULAR</span>
+            <h3>Solo Pro</h3>
+            <div class="plan-price" data-monthly="19" data-annual="15">$19 <small>/ mo</small></div>
+            <ul class="plan-list">
+              <li>300 AI company briefs &amp; drafts / month</li>
+              <li>Live 1-click Notion, HubSpot, Airtable &amp; Sheets sync</li>
+              <li>Automatic domain deduplication on every push</li>
+              <li>Encrypted CRM tokens via ASP.NET Data Protection</li>
+            </ul>
+            <a class="btn btn-primary" href="https://polar.sh" target="_blank" rel="noreferrer">Upgrade via Polar.sh</a>
+          </article>
+
+          <article class="plan">
+            <span class="plan-tag">03 // AGENCY / TEAM</span>
+            <h3>Team</h3>
+            <div class="plan-price" data-monthly="39" data-annual="30">$39 <small>/ mo</small></div>
+            <ul class="plan-list">
+              <li>1,000 AI company briefs &amp; drafts / month</li>
+              <li>Custom ICP scoring criteria &amp; prompt tuning</li>
+              <li>Priority CRM sync &amp; support</li>
+              <li>Merchant-of-Record global VAT invoicing</li>
+            </ul>
+            <a class="btn btn-secondary" href="https://polar.sh" target="_blank" rel="noreferrer">Choose Team</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTANT FREE LICENSE KEY GENERATOR -->
+    <section id="free-key" class="section" style="border-bottom:0;">
+      <div class="frame">
+        <div class="trial-grid reveal-card">
+          <div>
+            <span class="section-index">04 / Start in 30 Seconds</span>
+            <h2 style="font-size:2rem;margin-bottom:0.85rem;">Issue your live Free Starter Key.</h2>
+            <p style="color:var(--muted);margin:0;">
+              No credit card required. Enter your work email to mint an active 15-credit key directly from the PageCRM ASP.NET Core 10 API, then paste it into the Chrome Side Panel Settings tab.
+            </p>
+          </div>
+
+          <form id="free-key-form" novalidate>
+            <div class="field">
+              <label for="email">Work Email</label>
+              <span id="email-hint" class="hint">Format: alex@company.com</span>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                aria-describedby="email-hint"
+                aria-invalid="false"
+                data-error="email-error"
+                placeholder="alex@company.com"
+              >
+              <div id="email-error" class="error-msg">Error: Enter a valid email address in the format alex@company.com.</div>
+            </div>
+            <button id="btn-mint-key" class="btn btn-primary" type="submit">Mint Free License Key</button>
+            <div id="key-output" class="key-box" hidden aria-live="polite">
+              <span id="key-text"></span>
+              <button id="btn-copy-key" class="btn btn-sm" type="button">Copy Key</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="frame foot-row">
+      <span>PAGECRM // PRECISION B2B LEAD CAPTURE</span>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a> · <a href="/scalar/v1">API Reference</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

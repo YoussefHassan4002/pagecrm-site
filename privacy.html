@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — PageCRM</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame nav">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        PageCRM
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="frame">
+    <article class="prose">
+      <span class="section-index">LEGAL // DATA DISCLOSURE</span>
+      <h1>Privacy Policy for PageCRM</h1>
+      <p style="color:var(--muted);"><strong>Last updated:</strong> December 22, 2026</p>
+
+      <h2>1. What Data We Collect</h2>
+      <p>PageCRM operates strictly on user demand. When you open the PageCRM side panel and explicitly click <strong>Scan Current Tab</strong>, the extension reads the active tab's URL, title, meta description, public contact links, and visible text locally inside your browser.</p>
+      <p>Only when you explicitly click <strong>AI Brief &amp; Save</strong> or <strong>Generate Draft</strong> is that visible page excerpt sent to the PageCRM API along with your license key. When you configure a CRM integration (Notion, HubSpot, Airtable, or Google Sheets), we store your API/OAuth token encrypted at rest solely to push leads you choose to sync.</p>
+
+      <h2>2. How Data Is Stored</h2>
+      <ul>
+        <li><strong>Local Browser Storage:</strong> Your API URL, license key, and preferences are stored in <code>chrome.storage.local</code> on your device.</li>
+        <li><strong>Server Storage:</strong> Your email address, license status, monthly credit count, saved lead summaries, and encrypted CRM tokens (protected with ASP.NET Core Data Protection) are stored in PostgreSQL.</li>
+      </ul>
+
+      <h2>3. How Data Is Used</h2>
+      <ul>
+        <li>Generating structured company briefs and outreach drafts strictly on user click.</li>
+        <li>Preventing duplicate CRM records by matching normalized company domains before writing.</li>
+        <li>Tracking subscription tier and monthly usage quotas.</li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <ul>
+        <li><strong>Google Gemini API:</strong> Processes user-submitted page excerpts to return structured company briefs and outreach drafts.</li>
+        <li><strong>Polar.sh:</strong> Merchant of Record handling checkout, VAT/sales tax, and license verification.</li>
+        <li><strong>User-Selected CRMs (Notion, HubSpot, Airtable, Google Sheets):</strong> Receives lead records only when you click Sync.</li>
+      </ul>
+
+      <h2>5. Data Sharing &amp; Limited Use Certification</h2>
+      <p>We <strong>do not</strong> sell, rent, or trade user data to third parties. We never collect background browsing history, never run hidden scrapers, and never use data for advertising, creditworthiness, or lending decisions.</p>
+
+      <h2>6. Data Retention and Deletion</h2>
+      <p>You can delete any saved lead or disconnect CRM tokens inside the PageCRM Side Panel at any time. To request full account deletion, email <a href="mailto:support@pagecrm.app">support@pagecrm.app</a> and all records are removed within 7 days.</p>
+
+      <h2>7. Contact</h2>
+      <p>Privacy questions? Contact <a href="mailto:support@pagecrm.app">support@pagecrm.app</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="frame foot-row">
+      <span>PAGECRM // PRIVACY</span>
+      <a href="./">← Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>
